@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Confort para el Hogar Obregón · Crédito en tu recibo CFE</title>
+<meta name="description" content="Refrigeradores, lavadoras y aires Whirlpool, Mabe y Frikko, y sistemas solares llave en mano en Cd. Obregón. Paga con crédito en tu recibo de CFE (programa ASI).">
+<meta name="theme-color" content="#F4F4F1">
+<meta property="og:title" content="Confort para el Hogar Obregón · Crédito en tu recibo CFE">
+<meta property="og:description" content="Estrena refri, lavadora, aire o tu sistema solar y págalo en tu recibo de luz. Proveedor autorizado del programa ASI de CFE en Ciudad Obregón.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/037-whatsapp-image-20261209-215321.jpg">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script defer src="script.js"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Confort para el Hogar Obregón",
+  "alternateName": "Confort Solar",
+  "description": "Refrigeradores, lavadoras y aires acondicionados a crédito y de contado, y sistemas fotovoltaicos llave en mano con crédito en el recibo de CFE (programa ASI) en Ciudad Obregón, Sonora.",
+  "telephone": "+526441910101",
+  "email": "confortparaelhogar@gmail.com",
+  "image": "assets/img/037-whatsapp-image-20261209-215321.jpg",
+  "logo": "assets/logo.png",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "José María Talamantes 403, Col. Luis Echeverría",
+    "addressLocality": "Ciudad Obregón",
+    "addressRegion": "Sonora",
+    "postalCode": "85197",
+    "addressCountry": "MX"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 27.4572798, "longitude": -109.9461984 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "13:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "15:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "13:00" }
+  ],
+  "sameAs": [
+    "https://www.facebook.com/people/Confort-Para-el-Hogar-Obreg%C3%B3n/61554674262763/",
+    "https://www.instagram.com/confortparaelhogar.obregon/"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "¿Cómo funciona el crédito en el recibo de CFE?", "acceptedAnswer": { "@type": "Answer", "text": "Eliges tu equipo y, si tu solicitud se aprueba en el programa ASI, pagas un abono bimestral junto con tu recibo de luz." } },
+    { "@type": "Question", "name": "¿Qué es el programa ASI?", "acceptedAnswer": { "@type": "Answer", "text": "Es un programa que financia equipos eficientes con cargo al recibo de energía eléctrica. Somos proveedor autorizado en ambos giros." } },
+    { "@type": "Question", "name": "¿También venden de contado?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, vendemos a crédito y de contado, a precio de proveedor." } },
+    { "@type": "Question", "name": "¿Qué marcas manejan?", "acceptedAnswer": { "@type": "Answer", "text": "Whirlpool, Mabe, Frikko y Midea, entre otras." } },
+    { "@type": "Question", "name": "¿Qué incluye un sistema solar llave en mano?", "acceptedAnswer": { "@type": "Answer", "text": "Un sistema fotovoltaico completo, listo para generar energía en tu casa. Escríbenos y armamos tu propuesta." } },
+    { "@type": "Question", "name": "¿Dónde atienden?", "acceptedAnswer": { "@type": "Answer", "text": "En Ciudad Obregón, Sonora y alrededores." } }
+  ]
+}
+</script>
+</head>
+<body data-tone="ice">
+
+<!-- ============ CARGADOR: medidor de luz ============ -->
+<div id="loader" role="status" aria-live="polite">
+  <div class="ld">
+    <div class="ld__ring">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="54" class="ld__bg"/><circle cx="60" cy="60" r="54" class="ld__fg" pathLength="100"/></svg>
+      <img src="assets/logo.png" alt="Logo de Confort para el Hogar" width="120" height="120">
+    </div>
+    <div class="odo" aria-hidden="true">
+      <span class="dig"><i><b>0</b><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b></i></span>
+      <span class="dig"><i style="--t:0"><b>0</b><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b></i></span>
+      <span class="dig"><i style="--t:1"><b>0</b><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b></i></span>
+      <span class="dig"><i style="--t:0"><b>0</b><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b></i></span>
+      <span class="dig"><i style="--t:0"><b>0</b><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b></i></span>
+      <span class="odo__u">kWh</span>
+    </div>
+    <p class="ld__t">Encendiendo tu comodidad…</p>
+  </div>
+</div>
+
+<div class="progress" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <div class="hdr__in">
+    <a class="brand" href="#inicio" aria-label="Confort para el Hogar Obregón, ir al inicio">
+      <span class="brand__chip"><img src="assets/logo.png" alt="Logo de Confort para el Hogar" width="48" height="48"></span>
+      <span class="brand__t">Confort para el hogar<small>Obregón</small></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#como">Cómo se paga</a>
+      <a href="#equipos">Equipos</a>
+      <a href="#frio">Aires</a>
+      <a href="#solar">Solar</a>
+      <a href="#visitanos">Visítanos</a>
+    </nav>
+    <a class="btn btn--amber btn--sm hdr__cta" data-wa="Hola, vi su página y estoy listo para conocer mi opción de crédito en el recibo de CFE.">Estoy listo, escríbeme</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú móvil">
+    <a href="#como" style="--i:0">Cómo se paga</a>
+    <a href="#equipos" style="--i:1">Equipos</a>
+    <a href="#frio" style="--i:2">Aires</a>
+    <a href="#solar" style="--i:3">Solar</a>
+    <a href="#visitanos" style="--i:4">Visítanos</a>
+    <a class="btn btn--amber" style="--i:5" data-wa="Hola, vi su página y estoy listo para conocer mi opción de crédito en el recibo de CFE.">Estoy listo, escríbeme</a>
+  </nav>
+</div>
+
+<a class="fab" id="fab" data-wa="Hola, vi su página y quiero más información." aria-label="Escribir por WhatsApp">
+  <span class="fab__bubble" id="fabBubble" aria-hidden="true">¿Hablamos?</span>
+  <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.8 3 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8c1.9 1 4 1.6 6.2 1.6 7.2 0 13-5.8 13-13S23.200 3 16 3zm0 23.700c-2 0-3.900-.5-5.500-1.500l-.4-.2-4 1 1.100-3.900-.3-.4A10.700 10.700 0 1 1 16 26.700zm5.900-8c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200s-.8 1-1 1.200c-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.300-.2-.3 0-.5.100-.7l.5-.6c.2-.2.2-.3.300-.5.100-.2.100-.4 0-.6l-1-2.400c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.900s1.300 3.400 1.400 3.600c.2.200 2.500 3.800 6 5.300.8.400 1.500.6 2 .7.800.3 1.600.2 2.200.1.700-.1 1.900-.8 2.200-1.500.3-.7.300-1.400.2-1.500-.1-.2-.3-.2-.6-.4z"/></svg>
+</a>
+
+<main id="main">
+
+<!-- ============ S1 · HERO ============ -->
+<section id="inicio" class="hero" data-tone="ice" aria-labelledby="h1">
+  <canvas id="aire" aria-hidden="true"></canvas>
+  <div class="hero__sun" aria-hidden="true"></div>
+  <div class="hero__ice" aria-hidden="true"></div>
+  <div class="wrap hero__grid">
+    <div class="hero__txt">
+      <p class="chip rv"><i class="dot" aria-hidden="true"></i>Proveedor autorizado · Programa ASI de CFE</p>
+      <h1 id="h1">
+        <span class="ln" style="--i:0"><span>Estrena tu hogar.</span></span>
+        <span class="ln" style="--i:1"><span>Págalo en tu</span></span>
+        <span class="ln" style="--i:2"><span><em class="u">recibo de luz.</em></span></span>
+      </h1>
+      <p class="lead rv" style="--d:.15s">Refrigeradores, lavadoras y aires acondicionados Whirlpool, Mabe, Frikko y más. O tu propio sistema solar llave en mano. Todo con crédito en tu recibo de CFE, en Ciudad Obregón y alrededores.</p>
+      <div class="cta-row rv" style="--d:.3s">
+        <a class="btn btn--amber mag" data-wa="Hola, vi su página y quiero mi crédito en el recibo de CFE. ¿Me orientan?">Quiero mi crédito en el recibo</a>
+        <a class="btn btn--line mag" href="#equipos">Ver equipos y abonos</a>
+      </div>
+      <a class="cue" href="#marcas" aria-label="Desliza para ver más"><span class="cue__l"><i></i></span><span class="mono">Desliza</span></a>
+    </div>
+
+    <div class="hero__scene" id="scene">
+      <div class="scene__in" id="sceneIn">
+        <div class="layer" data-depth="0.4">
+          <svg class="live" viewBox="0 0 480 520" role="img" aria-label="Ilustración animada de un aire acondicionado, una lavadora y un refrigerador, como en el logo de Confort para el Hogar">
+            <defs><clipPath id="drum"><circle cx="120" cy="308" r="46"/></clipPath></defs>
+            <g transform="translate(400 62)" class="sunx"><g class="rays" stroke="#FFB703" stroke-width="5" stroke-linecap="round">
+              <line x1="46" y1="0" x2="60" y2="0"/><line x1="46" y1="0" x2="60" y2="0" transform="rotate(30)"/><line x1="46" y1="0" x2="60" y2="0" transform="rotate(60)"/><line x1="46" y1="0" x2="60" y2="0" transform="rotate(90)"/><line x1="46" y1="0" x2="60" y2="0" transform="rotate(120)"/><line x1="46" y1="0" x2="60" y2="0" transform="rotate(150)"/><line x1="46" y1="0" x2="60" y2="0" transform="rotate(180)"/><line x1="46" y1="0" x2="60" y2="0" transform="rotate(210)"/><line x1="46" y1="0" x2="60" y2="0" transform="rotate(240)"/><line x1="46" y1="0" x2="60" y2="0" transform="rotate(270)"/><line x1="46" y1="0" x2="60" y2="0" transform="rotate(300)"/><line x1="46" y1="0" x2="60" y2="0" transform="rotate(330)"/>
+            </g><circle r="34" fill="#FFB703"/></g>
+            <g fill="none" stroke="#0D0F12" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+              <!-- aire -->
+              <g class="fl f1"><g class="pls">
+                <rect class="dr fillb" style="--fc:#fff" x="20" y="30" width="200" height="130" rx="18" pathLength="1"/>
+                <g transform="translate(78 95)">
+                  <circle class="dr" r="38" pathLength="1" style="--dl:.3s"/>
+                  <g class="spin" stroke="none" fill="#1E3A6D"><circle r="32" fill="none"/><path d="M0 0C-6 -14 -2 -28 0 -31C10 -26 8 -8 0 0Z"/><path d="M0 0C-6 -14 -2 -28 0 -31C10 -26 8 -8 0 0Z" transform="rotate(120)"/><path d="M0 0C-6 -14 -2 -28 0 -31C10 -26 8 -8 0 0Z" transform="rotate(240)"/></g>
+                  <circle r="5" fill="#0D0F12" stroke="none"/>
+                </g>
+                <path class="dr" style="--dl:.5s" d="M142 62h58M142 82h58M142 102h58M142 122h58" pathLength="1"/>
+              </g></g>
+              <!-- lavadora -->
+              <g class="fl f2"><g class="pls">
+                <rect class="dr fillb" style="--fc:#fff;--dl:.2s" x="20" y="175" width="200" height="215" rx="22" pathLength="1"/>
+                <path class="dr" style="--dl:.6s" d="M20 225H220" pathLength="1"/>
+                <circle class="dr" style="--dl:.7s" cx="48" cy="200" r="6" pathLength="1"/>
+                <circle class="dr" style="--dl:.75s" cx="72" cy="200" r="6" pathLength="1"/>
+                <rect class="dr" style="--dl:.8s" x="150" y="192" width="50" height="16" rx="8" pathLength="1"/>
+                <circle class="dr" style="--dl:.9s" cx="120" cy="308" r="60" pathLength="1"/>
+                <circle class="dr fillb" style="--fc:#EAF2FA;--dl:1s" cx="120" cy="308" r="46" pathLength="1"/>
+                <g clip-path="url(#drum)" stroke="none"><g class="wave"><path d="M50 308q17.500 -16 35 0t35 0t35 0t35 0V370H50Z" fill="#1E3A6D" opacity=".8"/></g></g>
+              </g></g>
+              <!-- refrigerador -->
+              <g class="fl f3"><g class="pls">
+                <rect class="dr fillb" style="--fc:#EAF2FA;--dl:.1s" x="235" y="30" width="190" height="360" rx="26" pathLength="1"/>
+                <path class="dr" style="--dl:.5s" d="M235 150H425" pathLength="1"/>
+                <path class="dr" style="--dl:.8s;stroke-width:8" d="M258 72V124M258 172V252" pathLength="1"/>
+                <circle class="led" cx="398" cy="58" r="6" fill="#22C55E" stroke="none"/>
+              </g></g>
+              <path d="M10 408H435" stroke-width="3" stroke-dasharray="2 10" opacity=".35"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="layer layer--solar" data-depth="1">
+          <div class="solar3d" id="solar3d" aria-hidden="true">
+            <div class="sp"><i class="sp__glare"></i></div>
+          </div>
+        </div>
+
+        <div class="layer layer--tk" data-depth="0.7">
+          <div class="ticker" aria-live="off">
+            <p class="mono tk__lbl">Tu abono bimestral hoy</p>
+            <p class="tk__name" id="tkName">Lavadora MABE 22 kg</p>
+            <p class="tk__price">$<span id="tkNum">1,126</span></p>
+            <p class="mono tk__foot">a 4 años · abono bimestral</p>
+          </div>
+        </div>
+
+        <div class="layer layer--pol" data-depth="0.2">
+          <figure class="polaroid">
+            <img src="assets/img/037-whatsapp-image-20261209-215321.jpg" alt="Paneles solares instalados en una azotea en Ciudad Obregón" width="1600" height="1200" decoding="async">
+            <figcaption class="mono">Confort Solar · Cd. Obregón</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S2 · MARCAS ============ -->
+<section id="marcas" class="marcas" data-tone="paper" aria-label="Marcas y categorías que manejamos">
+  <div class="marq" data-dir="-1">
+    <div class="marq__t">
+      <div class="marq__g"><span>Whirlpool</span><span>Mabe</span><span>Frikko</span><span>Midea</span><span>Y más</span></div>
+      <div class="marq__g" aria-hidden="true"><span>Whirlpool</span><span>Mabe</span><span>Frikko</span><span>Midea</span><span>Y más</span></div>
+    </div>
+  </div>
+  <div class="marq marq--r" data-dir="1">
+    <div class="marq__t">
+      <div class="marq__g"><span>Refrigeradores</span><span>Lavadoras</span><span>Aires</span><span>Solar</span></div>
+      <div class="marq__g" aria-hidden="true"><span>Refrigeradores</span><span>Lavadoras</span><span>Aires</span><span>Solar</span></div>
+    </div>
+  </div>
+  <div class="seal" aria-hidden="true">
+    <svg viewBox="0 0 200 200"><defs><path id="sealp" d="M100 100m-74 0a74 74 0 1 1 148 0a74 74 0 1 1 -148 0"/></defs>
+      <circle cx="100" cy="100" r="96" fill="#FFB703"/><circle cx="100" cy="100" r="88" fill="none" stroke="#0D0F12" stroke-width="1.500"/>
+      <text class="seal__t"><textPath href="#sealp" startOffset="0">PROVEEDOR AUTORIZADO · PROGRAMA ASI · CFE · </textPath></text>
+      <g transform="translate(100 100)" stroke="#0D0F12" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 4 4 -14 4 -2 14 -2 -4 16 -4 4Z" fill="#0D0F12"/></g>
+    </svg>
+  </div>
+</section>
+
+<!-- ============ S3 · MANIFIESTO ============ -->
+<section id="manifiesto" class="manifiesto scene" data-tone="paper" data-scene="manifiesto" aria-labelledby="man-t">
+  <div class="sticky man__stage">
+    <div class="wrap">
+      <p class="mono kicker">Nuestra idea</p>
+      <h2 id="man-t" class="man__t" data-split>Una casa cómoda no debería esperar a que te sobre el mes. En Confort para el Hogar equipamos tu casa a precio de proveedor y la pagas en abonos junto a tu <em>recibo de luz</em>. ¿Y si el recibo mismo pesara menos? Para eso existe Confort Solar: ponemos el <em>sol</em> a trabajar en tu techo.</h2>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S4 · DOS GIROS ============ -->
+<section id="giros" class="giros" data-tone="ice" aria-label="Nuestros dos giros: Hogar y Solar">
+  <article class="panel panel--hogar">
+    <div class="panel__bg"><img src="assets/img/023-whatsapp-image-20261209-215317.jpg" alt="Tres refrigeradores listos para entrega en la bodega de Confort para el Hogar" width="1200" height="1600" loading="lazy" decoding="async" data-par="1" style="object-position:50% 55%"><i class="panel__ov"></i></div>
+    <div class="panel__tx">
+      <p class="mono rv">Confort para el Hogar</p>
+      <h2 class="rv" style="--d:.08s">Refrigeradores, lavadoras y aires acondicionados</h2>
+      <p class="rv" style="--d:.16s">Whirlpool, Mabe, Frikko, Midea y más. A crédito en tu recibo de CFE o de contado, a precio de proveedor.</p>
+      <a class="btn btn--white rv" style="--d:.24s" href="#equipos">Quiero ver mi equipo ideal</a>
+    </div>
+  </article>
+  <article class="panel panel--solar" id="panelSolar">
+    <div class="panel__bg"><img src="assets/img/037-whatsapp-image-20261209-215321.jpg" alt="Paneles solares fotovoltaicos instalados en una azotea" width="1600" height="1200" loading="lazy" decoding="async" data-par="1" style="object-position:50% 50%"><i class="panel__ov"></i></div>
+    <div class="panel__tx">
+      <p class="mono rv">Confort Solar</p>
+      <h2 class="rv" style="--d:.08s">Sistemas fotovoltaicos llave en mano</h2>
+      <p class="rv" style="--d:.16s">Genera tu propia energía. Financiado con el programa ASI de CFE.</p>
+      <a class="btn btn--ink rv" style="--d:.24s" href="#solar">Quiero mi techo solar</a>
+    </div>
+  </article>
+</section>
+
+<!-- ============ S5 · EL RECIBO ============ -->
+<section id="como" class="como scene" data-tone="paper" data-scene="como" aria-labelledby="como-t">
+  <div class="sticky como__stage">
+    <div class="wrap como__grid">
+      <div class="receipt-w">
+        <div class="receipt">
+          <p class="r-h mono">Tu recibo de luz · Bimestre</p>
+          <div class="r-bars" aria-hidden="true"><i style="--w:86%"></i><i style="--w:62%"></i><i style="--w:74%"></i></div>
+          <div class="rl" data-at="0.02"><span>Equipo</span><b>Lavadora MABE 22 kg</b></div>
+          <div class="rl" data-at="0.27"><span>Solicitud programa ASI</span><b>en revisión<span class="dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></b></div>
+          <div class="rl rl--ok" data-at="0.52"><span>Estatus</span><b>Autorizado</b><i class="stamp" aria-hidden="true">Autorizado · ASI</i></div>
+          <div class="rl rl--tot" data-at="0.77"><span>Abono bimestral · 4 años</span><b>$<span id="rcNum">1,126</span></b></div>
+          <p class="r-foot mono">Ejemplo ilustrativo con la lavadora MABE 22 kg.</p>
+        </div>
+      </div>
+      <div class="como__txt">
+        <p class="mono kicker">Cómo se paga</p>
+        <h2 id="como-t">Así se paga en tu recibo</h2>
+        <p class="count mono" aria-hidden="true"><b id="stN">01</b> / 04</p>
+        <ol class="steps" id="steps">
+          <li class="step on" data-i="0"><h3>Elige lo que tu casa necesita</h3><p>Refrigerador, lavadora, aire acondicionado o tu sistema solar. Te ayudamos a escoger el tamaño y la marca justa, sin venderte de más.</p></li>
+          <li class="step" data-i="1"><h3>Platícanos por WhatsApp</h3><p>Nos escribes y te orientamos con lo que necesitas para solicitar tu crédito en el programa ASI de CFE.</p></li>
+          <li class="step" data-i="2"><h3>Se autoriza tu crédito</h3><p>Somos proveedor autorizado del programa ASI de CFE, así que el trámite va de la mano contigo (sujeto a aprobación).</p></li>
+          <li class="step" data-i="3"><h3>Estrena y paga en tu recibo</h3><p>Disfruta tu equipo desde el primer día y paga un abono bimestral que llega junto con tu recibo de luz. Tú eliges: 1, 2, 3 o 4 años.</p></li>
+        </ol>
+        <div class="dots4" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+        <a class="btn btn--amber" data-wa="Hola, estoy listo para empezar con mi crédito en el recibo de CFE. ¿Me ayudan?">Estoy listo para empezar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S6 · CATÁLOGO ============ -->
+<section id="equipos" class="cat" data-tone="ice" data-scene="cat" aria-labelledby="cat-t">
+  <div class="cat__scene" id="catScene">
+    <div class="cat__sticky">
+      <div class="wrap cat__head">
+        <div>
+          <p class="mono kicker">Equipos y abonos</p>
+          <h2 id="cat-t">Tu equipo, a tu plazo.</h2>
+          <p class="lead">Elige cuántos años quieres pagar y mira tu abono bimestral al instante.</p>
+        </div>
+        <div class="cat__ctl">
+          <div class="seg" role="group" aria-label="Plazo de pago">
+            <button type="button" data-pl="0" aria-pressed="false">1 año</button>
+            <button type="button" data-pl="1" aria-pressed="false">2 años</button>
+            <button type="button" data-pl="2" aria-pressed="false">3 años</button>
+            <button type="button" data-pl="3" aria-pressed="true" class="on">4 años</button>
+          </div>
+          <div class="chips" role="group" aria-label="Filtrar por tipo">
+            <button type="button" data-f="all" aria-pressed="true" class="on">Todos</button>
+            <button type="button" data-f="Refrigerador" aria-pressed="false">Refrigeradores</button>
+            <button type="button" data-f="Lavadora" aria-pressed="false">Lavadoras</button>
+          </div>
+          <p class="cat__n mono" aria-hidden="true"><b id="catN">01</b> / <span id="catT">14</span></p>
+        </div>
+      </div>
+      <div class="cat__vp" id="catVp">
+        <div class="cat__track" id="catTrack">
+
+          <article class="card" data-type="Lavadora" data-name="MABE 22 kg con agitador" data-p="3412,1879,1374,1126">
+            <div class="card__img"><img src="assets/img/003-whatsapp-image-20261209-214718.jpg" alt="Ficha de la lavadora MABE 22 kg con agitador con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Lavadora</p><h3>MABE 22 kg con agitador</h3><p class="price"><span class="num">$1,126</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+          <article class="card" data-type="Lavadora" data-name="Whirlpool 24 kg con agitador" data-p="3832,2110,1543,1264">
+            <div class="card__img"><img src="assets/img/004-whatsapp-image-20261209-214718.jpg" alt="Ficha de la lavadora Whirlpool 24 kg con agitador con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Lavadora</p><h3>Whirlpool 24 kg con agitador</h3><p class="price"><span class="num">$1,264</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+          <article class="card" data-type="Refrigerador" data-name="Whirlpool 11 pies sin dispensador" data-p="2660,1465,1071,878">
+            <div class="card__img"><img src="assets/img/010-whatsapp-image-20261209-215021.jpg" alt="Ficha del refrigerador Whirlpool 11 pies sin dispensador con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Refrigerador</p><h3>Whirlpool 11 pies sin dispensador</h3><p class="price"><span class="num">$878</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+          <article class="card" data-type="Refrigerador" data-name="Whirlpool 11 pies con dispensador" data-p="2773,1527,1116,915">
+            <div class="card__img"><img src="assets/img/011-whatsapp-image-20261209-215021.jpg" alt="Ficha del refrigerador Whirlpool 11 pies con dispensador con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Refrigerador</p><h3>Whirlpool 11 pies con dispensador</h3><p class="price"><span class="num">$915</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+          <article class="card" data-type="Refrigerador" data-name="Whirlpool 14 pies con dispensador" data-p="3130,1723,1260,1033">
+            <div class="card__img"><img src="assets/img/012-whatsapp-image-20261209-215021.jpg" alt="Ficha del refrigerador Whirlpool 14 pies con dispensador con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Refrigerador</p><h3>Whirlpool 14 pies con dispensador</h3><p class="price"><span class="num">$1,033</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+          <article class="card" data-type="Refrigerador" data-name="MABE 18 pies con dispensador" data-p="4569,2516,1839,1507">
+            <div class="card__img"><img src="assets/img/013-whatsapp-image-20261209-215021.jpg" alt="Ficha del refrigerador MABE 18 pies con dispensador con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Refrigerador</p><h3>MABE 18 pies con dispensador</h3><p class="price"><span class="num">$1,507</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+          <article class="card" data-type="Refrigerador" data-name="MABE 13 pies con dispensador" data-p="3445,1897,1387,1137">
+            <div class="card__img"><img src="assets/img/014-whatsapp-image-20261209-215021.jpg" alt="Ficha del refrigerador MABE 13 pies con dispensador con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Refrigerador</p><h3>MABE 13 pies con dispensador</h3><p class="price"><span class="num">$1,137</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+          <article class="card" data-type="Refrigerador" data-name="MABE 14 pies" data-p="4000,2202,1610,1319">
+            <div class="card__img"><img src="assets/img/015-whatsapp-image-20261209-215022.jpg" alt="Ficha del refrigerador MABE 14 pies con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Refrigerador</p><h3>MABE 14 pies</h3><p class="price"><span class="num">$1,319</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+          <article class="card" data-type="Refrigerador" data-name="MABE 18 pies sin dispensador" data-p="4043,2226,1628,1334">
+            <div class="card__img"><img src="assets/img/016-whatsapp-image-20261209-215022.jpg" alt="Ficha del refrigerador MABE 18 pies sin dispensador con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Refrigerador</p><h3>MABE 18 pies sin dispensador</h3><p class="price"><span class="num">$1,334</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+          <article class="card" data-type="Refrigerador" data-name="MABE 13 pies sin dispensador" data-p="3271,1801,1317,1079">
+            <div class="card__img"><img src="assets/img/017-whatsapp-image-20261209-215023.jpg" alt="Ficha del refrigerador MABE 13 pies sin dispensador con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Refrigerador</p><h3>MABE 13 pies sin dispensador</h3><p class="price"><span class="num">$1,079</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+          <article class="card" data-type="Refrigerador" data-name="MIDEA 19 pies" data-p="4139,2279,1666,1365">
+            <div class="card__img"><img src="assets/img/019-whatsapp-image-20261209-215029.jpg" alt="Ficha del refrigerador MIDEA 19 pies con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Refrigerador</p><h3>MIDEA 19 pies</h3><p class="price"><span class="num">$1,365</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+          <article class="card" data-type="Refrigerador" data-name="Whirlpool 21 pies con dispensador de agua y hielo" data-p="5941,3271,2392,1960">
+            <div class="card__img"><img src="assets/img/020-whatsapp-image-20261209-215029.jpg" alt="Ficha del refrigerador Whirlpool 21 pies con dispensador de agua y hielo con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Refrigerador</p><h3>Whirlpool 21 pies con dispensador de agua y hielo</h3><p class="price"><span class="num">$1,960</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+          <article class="card" data-type="Refrigerador" data-name="Whirlpool 18 pies negro" data-p="3747,2063,1509,1236">
+            <div class="card__img"><img src="assets/img/021-whatsapp-image-20261209-215030.jpg" alt="Ficha del refrigerador Whirlpool 18 pies negro con medidas y características" width="1080" height="1080" loading="lazy" decoding="async"><i class="shine"></i></div>
+            <div class="card__b"><p class="mono">Refrigerador</p><h3>Whirlpool 18 pies negro</h3><p class="price"><span class="num">$1,236</span><small>/ bimestral · <b class="pl">4 años</b></small></p><a class="btn btn--ink btn--sm" data-card>Lo quiero</a></div>
+          </article>
+
+          <article class="card card--last" data-last>
+            <div class="card__img"><img src="assets/img/028-whatsapp-image-20261209-215319.jpg" alt="Condensador de aire acondicionado Frikko inverter instalado en una azotea" width="1152" height="2048" loading="lazy" decoding="async" style="object-position:50% 35%"></div>
+            <div class="card__b"><p class="mono">Aires acondicionados</p><h3>Cotiza el tuyo</h3><p class="price"><small>Cuéntanos tu espacio y armamos tu opción.</small></p><a class="btn btn--ink btn--sm" data-wa="Hola, quiero cotizar un aire acondicionado y pagarlo en mi recibo de CFE.">Quiero cotizar mi aire</a></div>
+          </article>
+        </div>
+      </div>
+      <div class="wrap cat__foot">
+        <div class="cat__bar" aria-hidden="true"><i id="catBar"></i></div>
+        <p class="note">Abonos informados por Confort para el Hogar, sujetos a aprobación del programa ASI y disponibilidad. Confirma el precio vigente por WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S7 · FRÍO ============ -->
+<section id="frio" class="frio" data-tone="ice" aria-labelledby="frio-t">
+  <div class="wrap frio__grid">
+    <div class="frio__txt">
+      <p class="mono kicker rv">Aires acondicionados</p>
+      <h2 id="frio-t" class="rv" style="--d:.08s">El verano de Obregón ya no manda en tu casa.</h2>
+      <p class="lead rv" style="--d:.16s">Aires acondicionados de marcas como Frikko, más refrigeradores y lavadoras que aguantan el ritmo de tu familia. Todo a precio de proveedor y con crédito en tu recibo de CFE.</p>
+      <div class="thermo rv" style="--d:.24s" role="img" aria-label="Ilustración: de calor afuera a fresco adentro">
+        <div class="thermo__bar"><i class="thermo__k" id="thermoK"></i></div>
+        <div class="thermo__l mono"><span>Calor afuera</span><span>Fresco adentro</span></div>
+        <p class="mono thermo__i">Ilustración</p>
+      </div>
+      <a class="btn btn--amber rv" style="--d:.32s" data-wa="Hola, quiero cotizar un aire acondicionado y pagarlo en mi recibo de CFE.">Quiero cotizar mi aire</a>
+    </div>
+    <div class="mos">
+      <div class="mask mask--a"><div class="mask__p" data-par="0.8"><img src="assets/img/028-whatsapp-image-20261209-215319.jpg" alt="Condensador de aire acondicionado Frikko inverter instalado en la azotea de una casa" width="1152" height="2048" loading="lazy" decoding="async" style="object-position:50% 35%"></div></div>
+      <div class="mask mask--b"><div class="mask__p" data-par="1.2"><img src="assets/img/044-whatsapp-image-20261209-215322.jpg" alt="Refrigerador MABE side by side con dispensador de agua" width="900" height="1600" loading="lazy" decoding="async" style="object-position:45% 40%"></div></div>
+      <div class="mask mask--c"><div class="mask__p" data-par="0.6"><img src="assets/img/023-whatsapp-image-20261209-215317.jpg" alt="Tres refrigeradores nuevos en la bodega de la tienda" width="1200" height="1600" loading="lazy" decoding="async" style="object-position:50% 55%"></div></div>
+      <svg class="airflow" viewBox="0 0 600 720" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke="#1E3A6D" stroke-opacity=".34" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke">
+        <path d="M-10 120C120 60 200 200 330 140S520 90 610 150"/>
+        <path d="M-10 250C100 190 230 330 350 260S520 210 610 280"/>
+        <path d="M-10 380C130 320 210 460 340 390S520 340 610 410"/>
+        <path d="M-10 510C110 450 240 590 360 520S520 470 610 540"/>
+        <path d="M-10 640C140 580 220 710 350 650S520 600 610 670"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S8 · PORTAL SOLAR ============ -->
+<section id="portal" class="portal scene" data-tone="ink" data-scene="portal" aria-labelledby="portal-t">
+  <div class="sticky portal__stage">
+    <div class="portal__frame" id="portalFrame">
+      <img src="assets/img/037-whatsapp-image-20261209-215321.jpg" alt="Paneles solares fotovoltaicos bajo el sol en una azotea de Ciudad Obregón" width="1600" height="1200" loading="lazy" decoding="async" id="portalImg" style="object-position:50% 50%">
+      <i class="portal__sweep" aria-hidden="true"></i>
+      <i class="portal__grad" aria-hidden="true"></i>
+    </div>
+    <div class="wrap portal__tx">
+      <p class="mono kicker" id="pLabel">Confort Solar</p>
+      <h2 id="portal-t" data-split>Ahora, el sol trabaja para ti.</h2>
+      <div id="pSub">
+        <p class="lead">Sistemas fotovoltaicos llave en mano, financiados con el programa ASI de CFE.</p>
+        <a class="btn btn--amber" data-wa="Hola, quiero mi sistema solar y financiarlo con el programa ASI de CFE.">Quiero mi sistema solar</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S9 · SOLAR LLAVE EN MANO ============ -->
+<section id="solar" class="solar" data-tone="sun" aria-labelledby="solar-t">
+  <div class="wrap">
+    <header class="solar__head">
+      <p class="mono kicker rv">Llave en mano</p>
+      <h2 id="solar-t" class="rv" style="--d:.08s">Tu techo, tu propia energía.</h2>
+      <p class="lead rv" style="--d:.16s">Tú no te preocupas por nada: nosotros armamos e instalamos el sistema completo.</p>
+    </header>
+    <div class="stacks" id="stacks">
+      <article class="stack" style="--i:0"><div class="stack__in">
+        <div class="stack__tx"><span class="bignum" aria-hidden="true">01</span><h3>Partimos de tu recibo</h3><p>Revisamos tu consumo para dimensionar el sistema que tu casa realmente necesita.</p></div>
+        <div class="stack__vis stack__vis--chart">
+          <svg viewBox="0 0 300 190" role="img" aria-label="Ilustración de barras que representan el consumo bimestral bajando">
+            <g class="bars">
+              <rect x="20" y="30" width="34" height="130" rx="6" style="--k:0"/>
+              <rect x="64" y="30" width="34" height="130" rx="6" style="--k:1"/>
+              <rect x="108" y="30" width="34" height="130" rx="6" style="--k:2"/>
+              <rect x="152" y="30" width="34" height="130" rx="6" style="--k:3"/>
+              <rect x="196" y="30" width="34" height="130" rx="6" style="--k:4"/>
+              <rect x="240" y="30" width="34" height="130" rx="6" style="--k:5"/>
+            </g>
+            <path d="M10 162H290" stroke="#0D0F12" stroke-width="2"/>
+            <text x="10" y="184" class="mono-t">Bimestres · Ilustración</text>
+          </svg>
+        </div>
+      </div></article>
+      <article class="stack" style="--i:1"><div class="stack__in">
+        <div class="stack__tx"><span class="bignum" aria-hidden="true">02</span><h3>Diseñamos tu sistema</h3><p>Elegimos paneles, inversor y estructura para tu azotea.</p></div>
+        <div class="stack__vis"><img src="assets/img/037-whatsapp-image-20261209-215321.jpg" alt="Paneles solares instalados sobre una estructura en una azotea" width="1600" height="1200" loading="lazy" decoding="async" style="object-position:50% 50%"></div>
+      </div></article>
+      <article class="stack" style="--i:2"><div class="stack__in">
+        <div class="stack__tx"><span class="bignum" aria-hidden="true">03</span><h3>Lo instalamos por ti</h3><p>Nuestro equipo mide, arma y deja funcionando tu sistema fotovoltaico.</p></div>
+        <div class="stack__vis"><img src="assets/img/032-whatsapp-image-20261209-215320.jpg" alt="Dos instaladores con casco miden la estructura de paneles solares en una azotea" width="960" height="1280" loading="lazy" decoding="async" style="object-position:30% 40%"></div>
+      </div></article>
+      <article class="stack" style="--i:3"><div class="stack__in">
+        <div class="stack__tx"><span class="bignum" aria-hidden="true">04</span><h3>Lo financias con ASI</h3><p>Pagas tu sistema a través del programa ASI de CFE, sin descapitalizarte de golpe.</p>
+          <a class="btn btn--ink" data-wa="Hola, quiero que me cotizen mi sistema solar con el programa ASI de CFE.">Quiero que me cotizen mi sistema</a></div>
+        <div class="stack__vis"><img src="assets/img/042-whatsapp-image-20261209-215322.jpg" alt="Inversor solar Growatt instalado en la pared de una casa" width="1600" height="900" loading="lazy" decoding="async" style="object-position:50% 45%"></div>
+      </div></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S10 · PREGUNTAS ============ -->
+<section id="faq" class="faq" data-tone="paper" aria-labelledby="faq-t">
+  <div class="wrap faq__grid">
+    <div class="faq__l">
+      <p class="mono kicker rv">Preguntas frecuentes</p>
+      <h2 id="faq-t" class="rv" style="--d:.08s">¿Dudas? Aquí las resolvemos.</h2>
+    </div>
+    <div class="faq__r">
+      <div class="qa rv"><h3><button type="button" aria-expanded="false" aria-controls="a1" id="q1">¿Cómo funciona el crédito en el recibo de CFE?<span class="pm" aria-hidden="true"></span></button></h3><div class="ans" id="a1" role="region" aria-labelledby="q1"><div><p>Eliges tu equipo y, si tu solicitud se aprueba en el programa ASI, pagas un abono bimestral junto con tu recibo de luz.</p></div></div></div>
+      <div class="qa rv"><h3><button type="button" aria-expanded="false" aria-controls="a2" id="q2">¿Qué es el programa ASI?<span class="pm" aria-hidden="true"></span></button></h3><div class="ans" id="a2" role="region" aria-labelledby="q2"><div><p>Es un programa que financia equipos eficientes con cargo al recibo de energía eléctrica. Somos proveedor autorizado en ambos giros.</p></div></div></div>
+      <div class="qa rv"><h3><button type="button" aria-expanded="false" aria-controls="a3" id="q3">¿También venden de contado?<span class="pm" aria-hidden="true"></span></button></h3><div class="ans" id="a3" role="region" aria-labelledby="q3"><div><p>Sí, vendemos a crédito y de contado, a precio de proveedor.</p></div></div></div>
+      <div class="qa rv"><h3><button type="button" aria-expanded="false" aria-controls="a4" id="q4">¿Qué marcas manejan?<span class="pm" aria-hidden="true"></span></button></h3><div class="ans" id="a4" role="region" aria-labelledby="q4"><div><p>Whirlpool, Mabe, Frikko y Midea, entre otras.</p></div></div></div>
+      <div class="qa rv"><h3><button type="button" aria-expanded="false" aria-controls="a5" id="q5">¿Qué incluye un sistema solar llave en mano?<span class="pm" aria-hidden="true"></span></button></h3><div class="ans" id="a5" role="region" aria-labelledby="q5"><div><p>Un sistema fotovoltaico completo, listo para generar energía en tu casa. Escríbenos y armamos tu propuesta.</p></div></div></div>
+      <div class="qa rv"><h3><button type="button" aria-expanded="false" aria-controls="a6" id="q6">¿Dónde atienden?<span class="pm" aria-hidden="true"></span></button></h3><div class="ans" id="a6" role="region" aria-labelledby="q6"><div><p>En Ciudad Obregón, Sonora y alrededores.</p></div></div></div>
+      <a class="btn btn--ink rv" data-wa="Hola, tengo una duda sobre el crédito en el recibo de CFE y quisiera preguntarles.">¿Aún tienes dudas? Pregúntanos por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S11 · VISÍTANOS ============ -->
+<section id="visitanos" class="visit" data-tone="sun" aria-labelledby="vis-t">
+  <div class="wrap visit__grid">
+    <div class="visit__l">
+      <p class="mono kicker rv">Visítanos</p>
+      <h2 id="vis-t" class="rv" style="--d:.08s">Pásate a la tienda, aquí en Obregón.</h2>
+      <div class="board rv" id="board">
+        <p class="board__st" id="status"><i class="dot" aria-hidden="true"></i><span id="statusT">Consultando horario…</span></p>
+        <ul class="board__rows">
+          <li data-days="1,2,3,4,5"><span>Lun–Vie</span><b class="t">9:00–13:00 · 15:00–18:00</b></li>
+          <li data-days="6"><span>Sáb</span><b class="t">9:00–13:00</b></li>
+          <li data-days="0"><span>Dom</span><b class="t">Cerrado</b></li>
+        </ul>
+        <p class="board__f mono">En redes y por WhatsApp respondemos 24/7</p>
+      </div>
+      <address class="info rv">
+        <p><span class="mono">Dirección</span>José María Talamantes #403, Col. Luis Echeverría, Cd. Obregón, Sonora</p>
+        <p><span class="mono">WhatsApp ventas</span><a href="tel:+526441910101">644 191 0101</a></p>
+        <p><span class="mono">WhatsApp</span><a href="tel:+526441993562">644 199 3562</a></p>
+        <p><span class="mono">Correo</span><a href="mailto:confortparaelhogar@gmail.com">confortparaelhogar@gmail.com</a></p>
+        <p><span class="mono">Redes</span><a href="https://www.facebook.com/people/Confort-Para-el-Hogar-Obreg%C3%B3n/61554674262763/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/confortparaelhogar.obregon/" target="_blank" rel="noopener">Instagram @confortparaelhogar.obregon</a></p>
+      </address>
+      <div class="cta-row rv">
+        <a class="btn btn--ink" href="https://maps.app.goo.gl/y3ftGuhpw5CLFHi66" target="_blank" rel="noopener">Llévame a la tienda</a>
+        <a class="btn btn--line" data-wa="Hola, antes de ir a la tienda quisiera preguntarles algo.">Escríbenos primero</a>
+      </div>
+    </div>
+    <div class="visit__r">
+      <div class="mask mask--map"><div class="mask__p"><iframe title="Mapa de Google con la ubicación de Confort para el Hogar en Ciudad Obregón, Sonora" src="https://www.google.com/maps?q=27.4572798,-109.9461984&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ S12 · CTA FINAL + FORMULARIO ============ -->
+<section id="contacto" class="final" data-tone="ink" aria-labelledby="fin-t">
+  <div class="final__big" aria-hidden="true">HOGAR</div>
+  <div class="final__halo" aria-hidden="true"></div>
+  <div class="wrap final__grid">
+    <div class="final__l">
+      <p class="mono kicker rv">Tu turno</p>
+      <h2 id="fin-t" class="rv" style="--d:.08s">¿Listo para estrenar sin que te pese?</h2>
+      <p class="lead rv" style="--d:.16s">Cuéntanos qué necesitas y seguimos la plática en WhatsApp.</p>
+    </div>
+    <form class="folio rv" id="form" novalidate style="--d:.2s">
+      <p class="mono folio__h">Folio de solicitud</p>
+      <div class="fld"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" required placeholder="¿Cómo te llamas?"><p class="err" id="e-nombre" role="alert"></p></div>
+      <div class="fld"><label for="f-int">¿Qué te interesa?</label>
+        <select id="f-int" name="interes">
+          <option>Refrigerador</option><option>Lavadora</option><option>Aire acondicionado</option><option>Sistema solar</option><option>Aún no lo sé</option>
+        </select></div>
+      <div class="fld"><label for="f-msg">Mensaje <small>(opcional)</small></label><textarea id="f-msg" name="mensaje" rows="3" placeholder="Modelo, plazo o cualquier duda"></textarea></div>
+      <button class="btn btn--amber btn--block" type="submit">Estoy listo, abrir WhatsApp</button>
+      <p class="ok" id="formOk" role="status" hidden>¡Listo! Abrimos WhatsApp para ti.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ============ S13 · FOOTER ============ -->
+<footer class="foot" data-tone="ink">
+  <div class="wrap">
+    <p class="wordmark" id="wordmark" aria-hidden="true"><span>Confort para</span> <span>el hogar</span></p>
+    <div class="foot__grid">
+      <div>
+        <span class="brand__chip brand__chip--lg"><img src="assets/logo.png" alt="Logo de Confort para el Hogar" width="80" height="80" loading="lazy"></span>
+        <p class="foot__d">Electrodomésticos y energía solar en Ciudad Obregón. Estrena tu hogar y págalo en tu recibo de luz.</p>
+      </div>
+      <nav aria-label="Pie de página"><h3 class="mono">Navegación</h3><a href="#como">Cómo se paga</a><a href="#equipos">Equipos</a><a href="#frio">Aires</a><a href="#solar">Solar</a><a href="#visitanos">Visítanos</a></nav>
+      <div><h3 class="mono">Contacto</h3><a href="tel:+526441910101">644 191 0101</a><a href="tel:+526441993562">644 199 3562</a><a href="mailto:confortparaelhogar@gmail.com">confortparaelhogar@gmail.com</a>
+        <a href="https://www.facebook.com/people/Confort-Para-el-Hogar-Obreg%C3%B3n/61554674262763/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/confortparaelhogar.obregon/" target="_blank" rel="noopener">Instagram</a></div>
+      <div><h3 class="mono">Horario</h3><p>Lun–Vie 9:00–13:00 · 15:00–18:00</p><p>Sáb 9:00–13:00</p><p>Dom cerrado</p></div>
+    </div>
+    <p class="foot__c">© 2026 Confort para el Hogar Obregón · Ciudad Obregón, Sonora</p>
+  </div>
+  <button class="totop" id="totop" type="button" aria-label="Volver arriba">
+    <svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="22" class="totop__bg"/><circle cx="26" cy="26" r="22" class="totop__fg" id="totopRing"/><path d="M26 34V18M18 25l8-8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</footer>
+
+</body>
+</html>
