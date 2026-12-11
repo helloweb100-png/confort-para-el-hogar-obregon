@@ -291,6 +291,11 @@ html.a .dots4{display:flex}
 .seg button.on,.chips button.on{background:var(--ink);color:#fff}
 .chips{background:transparent;border-color:transparent;padding:0}
 .chips button{border:1px solid var(--line);background:rgba(255,255,255,.6)}
+.chips button{display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1.1rem;font-size:.95rem;background:#fff;border-color:rgba(13,15,18,.32)}
+.chips button:hover,.chips button.on{border-color:var(--ink)}
+.chips__n{font-size:.75rem;font-weight:700;line-height:1;padding:.22rem .5rem;border-radius:999px;background:rgba(13,15,18,.08)}
+.chips button.on .chips__n{background:var(--amber);color:var(--ink)}
+@media (max-width:639px){.chips button{padding:.55rem 1rem;font-size:.88rem}.chips__n{display:none}}
 .cat__n{display:none}
 .cat__vp{margin-top:26px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;padding:10px 0 24px;scrollbar-width:thin}
 .cat__track{display:flex;gap:16px;width:max-content;padding-inline:var(--gut)}
